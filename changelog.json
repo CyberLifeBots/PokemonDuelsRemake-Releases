@@ -1,6 +1,20 @@
 {
   "entries": [
     {
+      "version": "1.4.12",
+      "title": "Battle, replay and team builder fixes",
+      "changes": [
+        "Allied Bug-type figures can move from the bench across an entry occupied by Lotad.",
+        "Desperate Times now checks printed move damage. White and Gold attacks with 10–50 base damage qualify for the +50 bonus even after other damage modifiers apply.",
+        "Bind now gives the opponent Wait for each successful spin when Bind loses to a White or Gold attack.",
+        "Poison Blade can now poison the surviving opponent when the holder's White attack loses a damage battle.",
+        "The Duel Log can be opened while a replay is paused.",
+        "Replay controls show the current turn and the recorded total. The countdown starts at the length of that replay.",
+        "Back in the team builder now offers Save Team, Discard, and Keep Editing when a team has unsaved changes.",
+        "A pink bubble above the MP badge shows how many Mega or Transform turns remain."
+      ]
+    },
+    {
       "version": "1.4.11",
       "title": "Mayhem, replay and battle fixes",
       "changes": [
