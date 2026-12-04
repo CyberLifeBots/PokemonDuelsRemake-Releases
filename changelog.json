@@ -1,6 +1,15 @@
 {
   "entries": [
     {
+      "version": "1.4.13",
+      "title": "Guardian, Roar of Time and replay fixes",
+      "changes": [
+        "After Drampa is knocked out in battle, Guardian now lets you choose one of your figures in Ultra Space to take its place. This also works when Grass Knot knocks Drampa out.",
+        "Roar of Time now restores a transformed Mew to its original figure, wheel, and Ability. This applies to both Dialga and Origin Forme Dialga.",
+        "The replay controls now have a single place to open the Duel Log. Use the Duel Log button on the board, including while playback is paused."
+      ]
+    },
+    {
       "version": "1.4.12",
       "title": "Battle, replay and team builder fixes",
       "changes": [
