@@ -1,6 +1,15 @@
 {
   "entries": [
     {
+      "version": "1.4.14",
+      "title": "Replay, portrait matchmaking and Genesect Drive fixes",
+      "changes": [
+        "In replays, Hide now sits beside View Player in both portrait and landscape.",
+        "On phones held vertically, the Online Matchmaking update message wraps inside the card. The installed and latest versions, Check Again, and Back all fit on screen.",
+        "Genesect's Drives now exclude a matching-type opponent only when Genesect knocks it out in a wheel battle. A surround sends the opponent to the P.C. under normal knockout rules."
+      ]
+    },
+    {
       "version": "1.4.13",
       "title": "Guardian, Roar of Time and replay fixes",
       "changes": [
