@@ -1,6 +1,19 @@
 {
   "entries": [
     {
+      "version": "1.4.15",
+      "title": "Duel fixes, deck details and replay controls",
+      "changes": [
+        "Double Flight now ends the turn when the user has no legal follow-up attack.",
+        "Mighty Sphere sends opponents who surround themselves to your P.C. when a Fighting-type ally completes the surround. Venom Sphere also blocks damage bonuses from poisoned or noxious teammates of the opposing battler.",
+        "Ranked goal finishes now wait for server verification before you can leave the results screen.",
+        "Lobby spectators receive the host's clock updates and can see the Z-Gauges and Zones.",
+        "Choose View Deck Details in Teams to inspect your figures and plates. Team editor hover cards are taller.",
+        "Choose View Board after a duel to inspect the final position. Replays also include a debug log on the results screen.",
+        "In replays, Space plays or pauses and Shift toggles the controls. The board shows the normal turns remaining. Replay controls and match previews show recorded turn totals when available."
+      ]
+    },
+    {
       "version": "1.4.14",
       "title": "Replay, portrait matchmaking and Genesect Drive fixes",
       "changes": [
