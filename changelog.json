@@ -1,6 +1,16 @@
 {
   "entries": [
     {
+      "version": "1.4.16",
+      "title": "Deck Details and mobile duel layout",
+      "changes": [
+        "Deck Details now shows larger figures and plates side by side in landscape. Scroll through the plates while the figures stay in place.",
+        "Mega Plates appear alongside regular plates. Hover or tap to inspect cards, and use E for equipped evolutions and Megas or F for forms.",
+        "Back and Edit Team now work from Deck Details, including after rotating the screen.",
+        "Mobile browser duels now resize to the visible screen after rotation to help keep controls in reach."
+      ]
+    },
+    {
       "version": "1.4.15",
       "title": "Duel fixes, deck details and replay controls",
       "changes": [
