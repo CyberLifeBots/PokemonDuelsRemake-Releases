@@ -1,6 +1,21 @@
 {
   "entries": [
     {
+      "version": "1.4.17",
+      "title": "Duel fixes, quest rewards and team building",
+      "changes": [
+        "Rhyperior now moves at most two steps straight or one step diagonally, even with boosted MP. Stony Sphere stops opposing Flying and Fairy Pokémon from using abilities to pass through protected Rock Pokémon.",
+        "Omastar enters your P.C. before its opponent. Flying Blow lets Golisopod choose an open point next to its opponent. Jet Kick now grants movement and Wait when the opponent uses a second life.",
+        "Purple Z-Moves gain evolution stars on the wheel and in previews. Defend Order uses the Protect animation.",
+        "Genetic Chaos no longer offers a Photon marker when Mew copies Dusk Mane or Dawn Wings Necrozma. A Photon marker also suppresses Aerodactyl’s ability.",
+        "Pre-battle choices such as Zoroark’s Illusion now highlight the Pokémon under attack. The Zones button disappears during spectator wheel battles.",
+        "Star favorite Pokémon and plates to keep them at the top of team building. Filter moves by multiplier, repeat spins, bonus damage, movement, knockout or exclusion.",
+        "Updated the ability descriptions for Normal Forme Deoxys, Hawlucha, Tapu Fini, Wigglytuff and Wobbuffet. Search for Range to find the two ranged attackers.",
+        "Quests with rewards ready to claim appear first. Claimed quests move to the bottom, and a red dot marks available rewards.",
+        "Six of a Kind Mayhem excludes the genies and other Pokémon that cannot win by taking the goal."
+      ]
+    },
+    {
       "version": "1.4.16",
       "title": "Deck Details and mobile duel layout",
       "changes": [
