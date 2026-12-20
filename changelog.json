@@ -1,6 +1,19 @@
 {
   "entries": [
     {
+      "version": "1.4.18",
+      "title": "Mythical Mayhem, duel fixes and deck building",
+      "changes": [
+        "Mythical Mayhem joins Mayhem Tower. Take six Mew EX into battle against a random team of EX and UX Pokémon. In Mayhem rooms, either player can get the Mew team.",
+        "Duel chat opens at the start of online matches on desktop. On mobile it stays closed. Both show a reminder to play respectfully and a Discord link for support and deck ideas.",
+        "Tap outside a Pokémon banner in portrait mode to dismiss it. Field effects now sit below the banner.",
+        "Share UX Eevee decks with all eight evolutions. Favorite plates stay at the top, and a Restored Pokémon filter is available in the team builder, collection and library.",
+        "Mega Gyarados no longer triggers Rampager when Knock Off ends its Mega Evolution during a knockout. Kabutops’s Double-Edge now has two stars.",
+        "Necrozma retains each form’s wheel upgrades when switching fusions with Necroizer. Dusk Mane’s halo effects now stay closer to the figure.",
+        "Replays recognize legal plate plays such as Long Throw when no movement is available and handle repeated forfeits at the end of a duel."
+      ]
+    },
+    {
       "version": "1.4.17",
       "title": "Duel fixes, quest rewards and team building",
       "changes": [
