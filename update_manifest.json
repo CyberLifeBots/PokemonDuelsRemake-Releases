@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "latest_version": "1.4.17",
+  "latest_version": "1.4.18",
   "base_version": "1.0.0",
   "mandatory": false,
   "patch": {
@@ -495,6 +495,14 @@
         "sha256": "cabbb867df808bed4d3f35dc0a6a11de55e877fa25dec2ac0e6589f25793b036",
         "size_bytes": 1941320,
         "requires_version": "1.4.16",
+        "cumulative": false
+      },
+      {
+        "version": "1.4.18",
+        "url": "https://github.com/CyberLifeBots/PokemonDuelsRemake-Releases/releases/download/v1.4.18/PokemonDuelsRemake_1.4.18_patch.pck",
+        "sha256": "28220aca6032a594301e3f64ed869c751ef564e5fe8bcfbc26ae4beb79083315",
+        "size_bytes": 3540892,
+        "requires_version": "1.4.17",
         "cumulative": false
       }
     ]
