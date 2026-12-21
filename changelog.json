@@ -1,6 +1,17 @@
 {
   "entries": [
     {
+      "version": "1.4.19",
+      "title": "Holiday Special featuring Eiscue and the Holiday Chest",
+      "changes": [
+        "Meet Eiscue Ice Face EX and Eiscue EX. Both are available to everyone. Set one Eiscue Ice Face in your deck and its other form comes along automatically. Each form keeps its own wheel upgrades.",
+        "When Ice Face breaks in battle, Eiscue stays on its point. Bring back the ice by entering from the bench or changing the weather to Snow. Aurora Veil reduces damage to your Ice-type Pokémon by 30 for five turns.",
+        "Cold-Headed Calamity freezes the battle opponent and adjacent opposing Pokémon, then knocks out the user. Ice Face can take that hit.",
+        "Open the Holiday Chest in your inventory for a festive reveal of both forms. You can use them before opening the chest.",
+        "Ranked duels start with clear skies. Weather moves last 10 turns. Using another weather move restarts the timer, even if the weather stays the same. Weather chosen in match settings returns when a temporary change ends."
+      ]
+    },
+    {
       "version": "1.4.18",
       "title": "Mythical Mayhem, duel fixes and deck building",
       "changes": [
