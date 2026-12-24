@@ -1,6 +1,20 @@
 {
   "entries": [
     {
+      "version": "1.4.20",
+      "title": "Team building, duel rules and portrait fixes",
+      "changes": [
+        "Starring Pokémon and plates now moves the selected card without rebuilding the list. Plate artwork loads as you scroll, and searches reuse cards.",
+        "Wheel Builds unlock at figure level 5. You can still save up to five builds per figure. This change also requires the account server update.",
+        "Lombre can use Slippery once per turn to escape a surround. Its ability description now says so.",
+        "Sylveon UX plays the Dodge animation when it dodges.",
+        "Dazzling Gleam no longer treats white attacks changed by Rock Polish as gold during its field spin. X Speed also leaves field spins unchanged.",
+        "The portrait Quests button shows a red dot when rewards are ready to claim.",
+        "Tapping an ability in portrait keeps the button in place until the tap finishes.",
+        "Browser chat fills the portrait screen and adjusts to the keyboard. The matchmaking header scrolls with the page so it no longer covers the controls."
+      ]
+    },
+    {
       "version": "1.4.19",
       "title": "Holiday Special featuring Eiscue and the Holiday Chest",
       "changes": [
